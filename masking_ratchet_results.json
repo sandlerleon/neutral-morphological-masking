@@ -1,0 +1,33 @@
+{
+  "panel_A_ratchet": {
+    "monotonic_all_lineages": true,
+    "final_C_mean": 13.176666666666666,
+    "final_C_std": 3.608155884782265
+  },
+  "panel_B_glycation_decline": {
+    "k_glyc_t0": 0.2800000000000001,
+    "k_glyc_t400": 0.08997642621269883,
+    "percent_decline": 67.86556206689329
+  },
+  "panel_C_cross_protection": {
+    "freeze_generations": [
+      50,
+      400
+    ],
+    "mean_k_glyc_low_C": 0.24125402246802147,
+    "mean_k_glyc_high_C": 0.09288551318344755,
+    "final_I_low_C": 0.6397838995654304,
+    "final_I_high_C": 0.38957672966762225,
+    "cross_protection_ratio": 1.642253889525894
+  },
+  "parameters": {
+    "N_LINEAGES": 300,
+    "N_GENERATIONS": 400,
+    "P_MUT": 0.06,
+    "P_MASK": 0.55,
+    "K0_GLYC": 0.28,
+    "ALPHA": 0.09,
+    "G_SHOCK": 2.5,
+    "note": "All parameters illustrative, order-of-magnitude only."
+  }
+}

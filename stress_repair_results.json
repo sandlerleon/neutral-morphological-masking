@@ -1,0 +1,51 @@
+{
+  "check_1_stress_sweep": {
+    "G_values": [
+      0.4,
+      0.8,
+      1.2,
+      1.6,
+      2.0
+    ],
+    "k_glyc_times_G_true": [
+      0.11200000000000002,
+      0.22400000000000003,
+      0.336,
+      0.44800000000000006,
+      0.56
+    ],
+    "k_fit": [
+      0.12106481354304507,
+      0.23334174206646174,
+      0.34564224262571996,
+      0.4584668291965328,
+      0.5767010034227946
+    ],
+    "r_squared": [
+      0.9806302058810479,
+      0.9911941340539029,
+      0.9919951172366337,
+      0.9885761372125953,
+      0.992196090369474
+    ],
+    "fold_range_tested": 5.0,
+    "min_r_squared": 0.9806302058810479
+  },
+  "check_2_uniformity_sweep": {
+    "fold_change_us_0_to_1": 2.2520474817746567,
+    "manuscript_claim": "~2.3x"
+  },
+  "check_3_stereochemical_split": {
+    "epsilon": 1.8,
+    "racemic_persistently_bounded": true
+  },
+  "parameters": {
+    "N_UNITS": 4000,
+    "K0": 0.28,
+    "R_REPAIR": 0.35,
+    "SHIELD_S": 0.565,
+    "DT": 0.01,
+    "T_MAX": 12.0,
+    "note": "All kinetic constants illustrative, order-of-magnitude only -- not fitted to any measured chemistry."
+  }
+}
