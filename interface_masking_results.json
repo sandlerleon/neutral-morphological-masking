@@ -1,0 +1,41 @@
+{
+  "parameters": {
+    "SEED": 20261211,
+    "N_LINEAGES": 300,
+    "N_GEN": 1000,
+    "P_MUT": 0.06,
+    "P_MASK": 0.55,
+    "P_LOSS": 0.002,
+    "N_LYS": 12,
+    "K0": 0.28,
+    "Q_MAIN": 0.3,
+    "G_SHOCK": 2.5,
+    "R_REPAIR": 0.35,
+    "T_SHOCK": 8.0,
+    "note": "illustrative values, not fitted to any measurement"
+  },
+  "C_final_mean": 14.333333333333334,
+  "C_final_sd": 3.810803356540747,
+  "gain_events": 9821,
+  "loss_events": 5443,
+  "k_over_k0_final_by_q": {
+    "0.0": 1.0000000000000002,
+    "0.1": 0.8736111111111111,
+    "0.3": 0.6572222222222223,
+    "0.6": 0.3058333333333334
+  },
+  "shock_q_main": {
+    "0": {
+      "mean_k_over_k0": 1.0000000000000002,
+      "I_end_mean": 0.6665167551172143
+    },
+    "200": {
+      "mean_k_over_k0": 0.8647222222222222,
+      "I_end_mean": 0.6305850422666244
+    },
+    "1000": {
+      "mean_k_over_k0": 0.6572222222222223,
+      "I_end_mean": 0.5565302010785712
+    }
+  }
+}
