@@ -34,8 +34,9 @@ p.add_run(
   "two literatures appears underexplored, and making it yields a falsifiable proposal: because "
   "interfaces bury surface and glycation requires accessible surface, a lineage may inherit "
   "resistance to glycation from an assembly history unrelated to sugar. The manuscript derives five "
-  "predictions, names four experimentally tractable systems, and separates structural masking from "
-  "its proposed evolutionary cause. I believe it suits BioEssays\u2019 cell and molecular biology, "
+  "predictions, names four experimentally tractable systems, separates structural masking from its "
+  "proposed evolutionary cause, and shows that the protection is better read as time gained than "
+  "as damage avoided. I believe it suits BioEssays\u2019 cell and molecular biology, "
   "genetics and physiology readership, and extends constructive neutral evolution \u2014 a topic "
   "this journal has published on \u2014 from the informational domain into chemistry.")
 
@@ -51,7 +52,7 @@ p.add_run(
 
 p = P(); r = p.add_run("Compliance with the rubric. "); r.bold = True
 p.add_run("The hypothesis is stated in the abstract and again in the second section, and is supported "
-          "by published data throughout. The manuscript contains 4,304 words of body text, 31 "
+          "by published data throughout. The manuscript contains 4,761 words of body text, 31 "
           "references, two figures, two tables and one box, within the Hypotheses limits of "
           "4,000–5,000 words, 120 references and six display items. It includes an Introduction "
           "and Conclusions, is written in US English, and reference to unpublished work is confined to "
@@ -69,14 +70,15 @@ p.add_run("None of the following has collaborated with me or has any connection 
 for name in (
   "Arlin Stoltzfus, Institute for Bioscience and Biotechnology Research / NIST, Rockville, MD, USA "
   "— originator of constructive neutral evolution.",
-  "Georg K. A. Hochberg, Max Planck Institute for Terrestrial Microbiology, Marburg, Germany "
-  "— entrenchment of molecular complexes and interface evolution.",
-  "Sergio A. Muñoz-Gómez, Dalhousie University, Halifax, Canada — contemporary "
-  "assessment of constructive neutral evolution.",
-  "Joseph A. Marsh, MRC Human Genetics Unit, University of Edinburgh, UK — structure and "
-  "evolution of protein complexes and interfaces.",
-  "Naila Ahmed, University of Warwick / Qatar University — quantitative mass-spectrometric "
-  "analysis of protein glycation and advanced glycation end-products.",
+  "Georg K. A. Hochberg, Max Planck Institute for Terrestrial Microbiology and "
+  "Philipps-Universität Marburg, Germany — entrenchment of molecular complexes and "
+  "interface evolution.",
+  "Michael Lynch, Biodesign Center for Mechanisms of Evolution, Arizona State University, "
+  "Tempe, AZ, USA — non-adaptive origins of biological complexity.",
+  "Joseph A. Marsh, MRC Human Genetics Unit, University of Edinburgh, UK — structure, "
+  "assembly and evolution of protein complexes and their interfaces.",
+  "Nessar Ahmed, Manchester Metropolitan University, Manchester, UK — protein glycation and "
+  "advanced glycation end-products in disease.",
 ):
     p = P(name); p.paragraph_format.left_indent = Inches(0.3); p.paragraph_format.space_after = Pt(3)
 

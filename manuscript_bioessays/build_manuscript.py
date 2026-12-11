@@ -23,18 +23,19 @@ EMAIL = "sandler.leon@gmail.com"
 ORCID = "0009-0007-4584-808X"
 
 ABSTRACT = (
-    "Non-enzymatic glycation damages proteins at exposed lysines throughout life, and how fast a "
-    "given protein is damaged varies widely for reasons that local sequence only partly explains. "
-    "I propose that some of that variation is a historical accident. Constructive neutral evolution "
-    "lets protein complexes accumulate interfaces that were never selected for any function: a "
-    "mutation that would otherwise clash is tolerated once a complementary change in a partner "
-    "subunit masks it, and reverting either change is then harmful. Every such interface buries "
-    "surface, and burial removes the accessibility a lysine needs in order to react. Resistance to "
-    "glycation may therefore be "
-    "inherited from an assembly history that had nothing to do with sugar. The hypothesis predicts "
-    "that glycation sites are depleted at obligate interfaces, that resurrected monomeric ancestors "
-    "glycate faster than their modern complexed descendants, and that protection scales with buried "
-    "area rather than with sequence context."
+    "Non-enzymatic glycation damages proteins at accessible lysines, with susceptibility varying "
+    "for reasons that local sequence only partly explains. I propose that some of this variation "
+    "reflects evolutionary assembly history. Constructive neutral evolution can let protein "
+    "complexes accumulate interfaces through individually tolerated changes that subsequently "
+    "become entrenched. Such interfaces may bury reactive lysines, incidentally reducing their "
+    "susceptibility to glycation without direct selection for chemical protection. The hypothesis "
+    "predicts that interface burial explains variation in glycation beyond sequence context, that "
+    "ancestral and modern assembly states may differ in susceptibility, and that dissociation "
+    "increases glycation under matched structural conditions. A minimal illustrative model "
+    "identifies the conditions under which incidental protection could become substantial, and a "
+    "reactivity-weighted expression shows why protection is better read as time gained than as "
+    "damage avoided. Structural masking and its neutral evolutionary origin are distinguished as "
+    "independently testable propositions."
 )
 
 KEYWORDS = ("advanced glycation end-products, constructive neutral evolution, entrenchment, "
@@ -171,13 +172,15 @@ S += [("p",
  "finnigan,pillai]")]
 S += [("fig", "Figure1_masking_schematic.png")]
 S += [("caption",
- "Figure 1. Neutral morphological masking. a) A neutral mutation in subunit A creates a protrusion "
- "that clashes with subunit B; unmasked, it is structurally disruptive and is purged. b) A "
+ "Figure 1. Neutral morphological masking. a) A mutation in subunit A creates a protrusion that "
+ "clashes with subunit B unless it is accommodated by a complementary structural change; "
+ "unmasked it is disruptive and is purged. b) A "
  "complementary recess in B accommodates the protrusion. The pair is tolerated without being "
  "favored, the interface grows, and a lysine (K) that was solvent-exposed is buried with "
  "probability q. c) The arrangement is entrenched, because reverting either change re-exposes the "
- "clash. Only lysines that remain exposed can react with glucose (orange); the buried one is "
- "protected, although nothing selected it for protection.")]
+ "clash. Lysines that remain exposed stay available to glucose (orange); burial reduces the "
+ "accessibility, and hence the effective reactivity, of the other, although nothing selected "
+ "it for protection.")]
 
 S += [("h1", "Why glycation and interface burial could meet at the same residues")]
 S += [("p",
@@ -247,6 +250,22 @@ S += [("p",
  "exist.^[thornalley,zhang] What nobody has done is to intersect the two. That intersection is the "
  "whole hypothesis, and computing it is the first thing I would ask anyone to do with it.")]
 
+S += [("p",
+ "P is a statement about a rate constant, and it is worth being explicit about what that buys, "
+ "because the answer is not what one might assume. Writing D for the effective rate at which "
+ "damaged protein leaves the pool, the damaged fraction settles at k\u00b7G/(k\u00b7G + D), so a "
+ "protection P reduces damage at steady state by the full factor P only while k\u00b7G is small "
+ "compared with D. In a protein already close to saturation the same P buys almost nothing, since "
+ "the damaged fraction has nowhere left to rise. For a long-lived protein with no effective "
+ "clearance the informative readout is not damage at a fixed time but the time taken to reach a "
+ "given level of damage, and that time stretches by 1/(1 \u2212 P) whatever level is chosen: a 20% "
+ "reduction in the rate constant buys 25% more time, a 34% reduction buys 52% more. Two "
+ "consequences follow, and both run against the intuitive reading. The effect should be clearest "
+ "in proteins carrying an intermediate damage burden rather than in the most heavily modified "
+ "ones, and a survey that compares glycation at a single time point will understate the "
+ "protection precisely where the chemistry matters most. Protection of this kind is better "
+ "described as time gained than as damage avoided.")]
+
 S += [("h1", "What the hypothesis commits to: a minimal calculation")]
 S += [("p",
  "To see what the proposal actually asserts, it helps to write down the simplest system that "
@@ -290,13 +309,13 @@ S += [("p",
 
 S += [("h1", "Predictions, and what would refute them")]
 S += [("p",
- "The hypothesis is worth stating only because it can be wrong in ways that an ordinary adaptive "
- "account cannot. Table 1 lists five predictions and the result that would sink each one. Three "
- "features distinguish them from what selection-for-protection would predict. The effect should "
- "scale with buried area rather than with the quality of the sequence context; it should appear in "
- "lineages whose environment imposes no glycemic stress as readily as in those that face it; and it "
- "should be reversible by dissociating the complex, because the protection lives in the quaternary "
- "structure rather than in the sequence.")]
+ "The hypothesis generates predictions that can distinguish structural masking from competing "
+ "explanations, although no single observation establishes a neutral evolutionary origin. Table 1 "
+ "lists five predictions and their corresponding tests. Interface burial should explain variation "
+ "in glycation susceptibility beyond sequence context; incidental protection may arise without "
+ "historical selection for glycation resistance; and dissociation should increase susceptibility "
+ "when folding state and chemical conditions are controlled. Together these provide a framework "
+ "for evaluating the structural mechanism and its proposed evolutionary history separately.")]
 S += [("tab", None)]
 S += [("p",
  "The second prediction is the decisive one, because it fixes the order of events. Ancestral "
@@ -319,6 +338,20 @@ S += [("p",
  "interesting and the easier to refute; the weak form can survive its refutation. Table 2 "
  "separates what is already established from what is proposed here.")]
 S += [("tab2", None)]
+
+S += [("p",
+ "It is also worth fixing in advance what would count as a negative result, since a survey too "
+ "small to see the effect cannot distinguish its absence from its own lack of power. Suppose a "
+ "fraction \u03c0 of annotated glycation sites would fall in interface-buried positions under the "
+ "null, and the hypothesis depletes that fraction by P. Detecting the depletion at conventional "
+ "thresholds \u2014 5% two-sided, 80% power \u2014 then takes on the order of 560 mapped sites at "
+ "\u03c0 = 0.25 and P = 0.2, rising to roughly 2,300 for a 10% depletion and falling to about 190 "
+ "for the 34% depletion the illustrative model produces at q = 0.3. Whether the published "
+ "catalogs of experimentally identified glycation sites^[thornalley,zhang] already reach those "
+ "numbers for a given proteome is the first thing to check, and it decides which form of the "
+ "hypothesis is testable today: a depletion of a few percent would not be resolvable with "
+ "anything now available, and claiming otherwise from a null result would be an error of power, "
+ "not of biology.")]
 
 S += [("h1", "Four systems where the test is already feasible")]
 S += [("p",
@@ -365,8 +398,11 @@ S += [("p",
 S += [("p",
  "The most serious competing explanation is the straightforward one: that long-lived proteins facing "
  "sugar were selected to hide their vulnerable lysines, and interface burial is how selection did "
- "it. This cannot be excluded by correlation, only by timing, which is why the ancestral "
- "reconstruction test carries most of the weight. A second confound is stability. Complexes are "
+ "it. Evolutionary timing helps to distinguish the two, but establishing a neutral origin "
+ "additionally requires weighing the fitness consequences of the intermediate states and the "
+ "plausibility of alternative selective pressures, which is why the ancestral reconstruction "
+ "test carries weight without carrying the whole argument. A second confound is stability. "
+ "Complexes are "
  "generally more stable than their isolated subunits, and a more stable protein spends less time "
  "partly unfolded, which exposes residues that are buried in the native state. Any measured "
  "protection must therefore be apportioned between burial in the folded state and reduced "
@@ -474,7 +510,9 @@ S += [("p",
  "hard to reverse once complementary changes have locked it in. Every interface removes "
  "solvent-accessible surface, and some of the surface removed carries lysines that sugars would "
  "otherwise have found. A lineage can therefore inherit resistance to glycation from an assembly "
- "history that had nothing to do with sugar at all.")]
+ "history that had nothing to do with sugar at all. What it gains is time, not immunity: a "
+ "reduction in rate that looks negligible in a snapshot stretches the interval before any given "
+ "level of damage is reached.")]
 S += [("p",
  "The proposal is deliberately narrow, and it rests on a single measurable quantity: how often a "
  "growing interface happens to bury a glycation site. If that number is near zero the idea is "
@@ -513,11 +551,12 @@ BOX = [
 
 TABLE = [
  ("Prediction", "Test", "Result that would refute it"),
- ("1. Interface burial predicts reduced modification, after controlling for accessibility, "
-  "chemistry and detection bias.",
+ ("1. Interface burial predicts reduced modification, after controlling for intrinsic reactivity, "
+  "abundance and detection bias. Accessibility is the mediator being tested, not a covariate to "
+  "be adjusted away.",
   "Map experimentally determined glycation sites onto structures of obligate homo- and heteromers "
   "and onto monomeric orthologs, comparing buried and exposed lysines within the same protein and "
-  "matching for abundance and detection sensitivity.",
+  "matching for sequence-context reactivity, abundance and detection sensitivity.",
   "Buried and exposed lysines are modified at indistinguishable rates once those covariates are "
   "accounted for."),
  ("2. Protection can arise without historical selection for glycation resistance.",
@@ -529,10 +568,14 @@ TABLE = [
   "Regress per-lysine glycation rate on \u0394SASA and on a sequence-context predictor score; "
   "compare explanatory power and the increment from adding burial.",
   "\u0394SASA adds no explanatory power once sequence context is accounted for."),
- ("4. Protection does not track glycemic exposure.",
-  "Compare orthologous complexes from lineages with very different circulating sugar "
-  "concentrations and lifespans, controlling for phylogenetic non-independence.",
-  "Protection scales with glycemic exposure, as selection for resistance would predict."),
+ ("4. Incidental protection can occur in lineages with no evidence of historical selection for "
+  "glycation resistance.",
+  "Compare orthologous complexes across lineages differing in circulating sugar concentration and "
+  "lifespan, controlling for phylogenetic non-independence, and ask whether protection is present "
+  "where selection for resistance is implausible.",
+  "Protection is found only where selection for glycation resistance is plausible. A correlation "
+  "with glycemic exposure on its own favors an adaptive account without excluding incidental "
+  "protection."),
  ("5. Dissociation increases susceptibility under matched structural conditions.",
   "Measure glycation of the same protein assembled and dissociated at matched fraction-folded, "
   "using interface mutants in preference to denaturant.",
@@ -548,6 +591,8 @@ TABLE2 = [
  ("Neutral interface accumulation reduces glycation.", "Proposed hypothesis"),
  ("Chemical robustness can be inherited as a non-adaptive by-product.",
   "Proposed evolutionary interpretation"),
+ ("Protection is better read as time gained than as damage avoided.",
+  "Derived from the hypothesis"),
  ("The mechanism materially affects protein aging.", "Untested implication"),
 ]
 
