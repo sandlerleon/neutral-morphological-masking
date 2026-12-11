@@ -26,29 +26,33 @@ P("I am submitting the manuscript “Neutral morphological masking: could interf
 
 p = P(); r = p.add_run("Why this is novel and timely. "); r.bold = True
 p.add_run(
-  "Non-enzymatic glycation is unavoidable chemistry that damages proteins at exposed lysines "
-  "throughout life, and the large variation in susceptibility between proteins is usually explained "
-  "by local sequence context or, implicitly, by selection for protection. Two decades of work on "
-  "constructive neutral evolution have meanwhile shown that protein complexes accumulate interfaces "
-  "through steps that are tolerated rather than favoured, and that burial precedes the substitutions "
-  "that entrench it — most sharply in the hydrophobic-ratchet survey of multimer families "
-  "published in 2020. These two literatures have never been connected. Connecting them yields a "
-  "concrete, falsifiable proposal: because interfaces bury surface and glycation requires surface, a "
-  "lineage can inherit resistance to glycation from an assembly history that had nothing to do with "
-  "sugar. The hypothesis makes chemical robustness a spandrel rather than an adaptation, and it "
-  "predicts that glycation sites are depleted at obligate interfaces, that resurrected monomeric "
-  "ancestors glycate faster than their modern complexed descendants, and that the protection scales "
-  "with buried area rather than with sequence context. Each prediction can be tested with reagents "
-  "and datasets that already exist. I believe this will interest BioEssays’ cell and molecular "
-  "biology, genetics and physiology readership because it reframes a familiar aging-related chemistry "
-  "problem as a question about evolutionary history, and because it extends constructive neutral "
-  "evolution — a topic this journal has published on — from the informational domain into "
-  "chemistry.")
+  "Non-enzymatic glycation damages proteins at exposed lysines throughout life, and the wide "
+  "variation in susceptibility between proteins is usually explained by local sequence context or, "
+  "implicitly, by selection for protection. Separately, work on constructive neutral evolution has "
+  "shown that protein complexes accumulate interfaces through steps that are tolerated rather than "
+  "favored, and that burial precedes the substitutions that entrench it. The contact between these "
+  "two literatures appears underexplored, and making it yields a falsifiable proposal: because "
+  "interfaces bury surface and glycation requires accessible surface, a lineage may inherit "
+  "resistance to glycation from an assembly history unrelated to sugar. The manuscript derives five "
+  "predictions, names four experimentally tractable systems, and separates structural masking from "
+  "its proposed evolutionary cause. I believe it suits BioEssays\u2019 cell and molecular biology, "
+  "genetics and physiology readership, and extends constructive neutral evolution \u2014 a topic "
+  "this journal has published on \u2014 from the informational domain into chemistry.")
+
+p = P(); r = p.add_run("Related preprint. "); r.bold = True
+p.add_run(
+  "An earlier, related theoretical manuscript on neutral morphological masking in artificial-cell "
+  "chiral scaffolds is available as a preprint (https://doi.org/10.5281/zenodo.22150664). The "
+  "present manuscript substantially redevelops the concept in the context of naturally occurring "
+  "protein complexes, evolutionary entrenchment, lysine accessibility and non-enzymatic glycation. "
+  "It introduces distinct biological predictions and falsification criteria and does not rely on "
+  "the earlier chiral-scaffold simulation. The preprint is disclosed here for editorial "
+  "transparency.")
 
 p = P(); r = p.add_run("Compliance with the rubric. "); r.bold = True
 p.add_run("The hypothesis is stated in the abstract and again in the second section, and is supported "
-          "by published data throughout. The manuscript contains 4,037 words of body text, 31 "
-          "references, two figures, one table and one box, within the Hypotheses limits of "
+          "by published data throughout. The manuscript contains 4,304 words of body text, 31 "
+          "references, two figures, two tables and one box, within the Hypotheses limits of "
           "4,000–5,000 words, 120 references and six display items. It includes an Introduction "
           "and Conclusions, is written in US English, and reference to unpublished work is confined to "
           "a single illustrative calculation (Box 1 and Figure 2) whose code and output are openly "

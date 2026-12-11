@@ -29,7 +29,8 @@ ABSTRACT = (
     "lets protein complexes accumulate interfaces that were never selected for any function: a "
     "mutation that would otherwise clash is tolerated once a complementary change in a partner "
     "subunit masks it, and reverting either change is then harmful. Every such interface buries "
-    "surface, and buried lysines cannot be glycated. Resistance to glycation may therefore be "
+    "surface, and burial removes the accessibility a lysine needs in order to react. Resistance to "
+    "glycation may therefore be "
     "inherited from an assembly history that had nothing to do with sugar. The hypothesis predicts "
     "that glycation sites are depleted at obligate interfaces, that resurrected monomeric ancestors "
     "glycate faster than their modern complexed descendants, and that protection scales with buried "
@@ -43,37 +44,37 @@ ABBREV = ("AGE, advanced glycation end-product; CNE, constructive neutral evolut
           "HbA1c, hemoglobin A1c; SASA, solvent-accessible surface area.")
 
 REFS = {
- "maillard": "Maillard, L.-C. (1912). Action des acides aminés sur les sucres: formation des mélanoïdines par voie méthodique. Comptes Rendus de l'Académie des Sciences, 154, 66–68.",
+ "maillard": "Maillard, L.-C. (1912). Action des acides aminés sur les sucres: formation des mélanoïdines par voie méthodique. C. R. Acad. Sci., 154, 66–68.",
  "monnier": "Monnier, V. M., & Cerami, A. (1981). Nonenzymatic browning in vivo: A possible process for aging of long-lived proteins. Science, 211, 491–493. https://doi.org/10.1126/science.6779377",
- "vistoli": "Vistoli, G., De Maddis, D., Cipak, A., Zarkovic, N., Carini, M., & Aldini, G. (2013). Advanced glycoxidation and lipoxidation end products (AGEs and ALEs): An overview of their mechanisms of formation. Free Radical Research, 47(sup1), 3–27. https://doi.org/10.3109/10715762.2013.815348",
+ "vistoli": "Vistoli, G., De Maddis, D., Cipak, A., Zarkovic, N., Carini, M., & Aldini, G. (2013). Advanced glycoxidation and lipoxidation end products (AGEs and ALEs): An overview of their mechanisms of formation. Free Radic. Res., 47(sup1), 3–27. https://doi.org/10.3109/10715762.2013.815348",
  "khalifah": "Khalifah, R. G., Mott, J. D., Yang, S. X., Booth, A. A., Todd, P., & Hudson, B. G. (1996). Kinetics of nonenzymatic glycation of ribonuclease A leading to advanced glycation end products. Biochemistry, 35, 4645–4654. https://doi.org/10.1021/bi9525942",
  "johansen": "Johansen, M. B., Kiemer, L., & Brunak, S. (2006). Analysis and prediction of mammalian protein glycation. Glycobiology, 16, 844–853. https://doi.org/10.1093/glycob/cwl009",
- "venkatraman": "Venkatraman, J., Aggarwal, K., & Balaram, P. (2001). Helical peptide models for protein glycation: Proximity effects in catalysis of the Amadori rearrangement. Chemistry & Biology, 8, 611–625. https://doi.org/10.1016/S1074-5521(01)00036-9",
- "bunn": "Bunn, H. F., Haney, D. N., Kamin, S., Gabbay, K. H., & Gallop, P. M. (1976). The biosynthesis of human hemoglobin A1c: Slow glycosylation of hemoglobin in vivo. Journal of Clinical Investigation, 57, 1652–1659. https://doi.org/10.1172/JCI108436",
- "iberg": "Iberg, N., & Flückiger, R. (1986). Nonenzymatic glycosylation of albumin in vivo: Identification of multiple glycosylated sites. Journal of Biological Chemistry, 261, 13542–13545.",
- "thornalley": "Thornalley, P. J., Battah, S., Ahmed, N., Karachalias, N., Agalou, S., Babaei-Jadidi, R., & Dawnay, A. (2003). Quantitative screening of advanced glycation endproducts in cellular and extracellular proteins by tandem mass spectrometry. Biochemical Journal, 375, 581–592. https://doi.org/10.1042/BJ20030763",
- "zhang": "Zhang, Q., Ames, J. M., Smith, R. D., Baynes, J. W., & Metz, T. O. (2009). A perspective on the Maillard reaction and the analysis of protein glycation by mass spectrometry: Probing the pathogenesis of chronic disease. Journal of Proteome Research, 8, 754–769. https://doi.org/10.1021/pr800858h",
- "baynes": "Baynes, J. W. (2001). The role of AGEs in aging: Causation or correlation. Experimental Gerontology, 36, 1527–1537. https://doi.org/10.1016/S0531-5565(01)00138-3",
- "ahmed": "Ahmed, N. (2005). Advanced glycation endproducts: Role in pathology of diabetic complications. Diabetes Research and Clinical Practice, 67, 3–21. https://doi.org/10.1016/j.diabres.2004.09.004",
- "stoltzfus99": "Stoltzfus, A. (1999). On the possibility of constructive neutral evolution. Journal of Molecular Evolution, 49, 169–181. https://doi.org/10.1007/PL00006540",
- "stoltzfus12": "Stoltzfus, A. (2012). Constructive neutral evolution: Exploring evolutionary theory's curious disconnect. Biology Direct, 7, 35. https://doi.org/10.1186/1745-6150-7-35",
+ "venkatraman": "Venkatraman, J., Aggarwal, K., & Balaram, P. (2001). Helical peptide models for protein glycation: Proximity effects in catalysis of the Amadori rearrangement. Chem. Biol., 8, 611–625. https://doi.org/10.1016/S1074-5521(01)00036-9",
+ "bunn": "Bunn, H. F., Haney, D. N., Kamin, S., Gabbay, K. H., & Gallop, P. M. (1976). The biosynthesis of human hemoglobin A1c: Slow glycosylation of hemoglobin in vivo. J. Clin. Invest., 57, 1652–1659. https://doi.org/10.1172/JCI108436",
+ "iberg": "Iberg, N., & Flückiger, R. (1986). Nonenzymatic glycosylation of albumin in vivo: Identification of multiple glycosylated sites. J. Biol. Chem., 261, 13542–13545.",
+ "thornalley": "Thornalley, P. J., Battah, S., Ahmed, N., Karachalias, N., Agalou, S., Babaei-Jadidi, R., & Dawnay, A. (2003). Quantitative screening of advanced glycation endproducts in cellular and extracellular proteins by tandem mass spectrometry. Biochem. J., 375, 581–592. https://doi.org/10.1042/BJ20030763",
+ "zhang": "Zhang, Q., Ames, J. M., Smith, R. D., Baynes, J. W., & Metz, T. O. (2009). A perspective on the Maillard reaction and the analysis of protein glycation by mass spectrometry: Probing the pathogenesis of chronic disease. J. Proteome Res., 8, 754–769. https://doi.org/10.1021/pr800858h",
+ "baynes": "Baynes, J. W. (2001). The role of AGEs in aging: Causation or correlation. Exp. Gerontol., 36, 1527–1537. https://doi.org/10.1016/S0531-5565(01)00138-3",
+ "ahmed": "Ahmed, N. (2005). Advanced glycation endproducts: Role in pathology of diabetic complications. Diabetes Res. Clin. Pract., 67, 3–21. https://doi.org/10.1016/j.diabres.2004.09.004",
+ "stoltzfus99": "Stoltzfus, A. (1999). On the possibility of constructive neutral evolution. J. Mol. Evol., 49, 169–181. https://doi.org/10.1007/PL00006540",
+ "stoltzfus12": "Stoltzfus, A. (2012). Constructive neutral evolution: Exploring evolutionary theory's curious disconnect. Biol. Direct, 7, 35. https://doi.org/10.1186/1745-6150-7-35",
  "gray": "Gray, M. W., Lukeš, J., Archibald, J. M., Keeling, P. J., & Doolittle, W. F. (2010). Irremediable complexity? Science, 330, 920–921. https://doi.org/10.1126/science.1198594",
  "lukes": "Lukeš, J., Archibald, J. M., Keeling, P. J., Doolittle, W. F., & Gray, M. W. (2011). How a neutral evolutionary ratchet can build cellular complexity. IUBMB Life, 63, 528–537. https://doi.org/10.1002/iub.489",
- "munoz": "Muñoz-Gómez, S. A., Bilolikar, G., Wideman, J. G., & Geiler-Samerotte, K. (2021). Constructive neutral evolution 20 years later. Journal of Molecular Evolution, 89, 172–182. https://doi.org/10.1007/s00239-021-09996-y",
+ "munoz": "Muñoz-Gómez, S. A., Bilolikar, G., Wideman, J. G., & Geiler-Samerotte, K. (2021). Constructive neutral evolution 20 years later. J. Mol. Evol., 89, 172–182. https://doi.org/10.1007/s00239-021-09996-y",
  "speijer": "Speijer, D. (2011). Does constructive neutral evolution play an important role in the origin of cellular complexity? BioEssays, 33, 344–349. https://doi.org/10.1002/bies.201100010",
  "finnigan": "Finnigan, G. C., Hanson-Smith, V., Stevens, T. H., & Thornton, J. W. (2012). Evolution of increased complexity in a molecular machine. Nature, 481, 360–364. https://doi.org/10.1038/nature10724",
  "hochberg": "Hochberg, G. K. A., Liu, Y., Marklund, E. G., Metzger, B. P. H., Laganowsky, A., & Thornton, J. W. (2020). A hydrophobic ratchet entrenches molecular complexes. Nature, 588, 503–508. https://doi.org/10.1038/s41586-020-3021-2",
- "pillai": "Pillai, A. S., Chandler, S. A., Liu, Y., Signore, A. V., Cortez-Romero, C. R., Benesch, J. L. P., Laganowsky, A., Storz, J. F., Hochberg, G. K. A., & Thornton, J. W. (2020). Origin of complexity in haemoglobin evolution. Nature, 581, 480–485. https://doi.org/10.1038/s41586-020-2292-y",
- "shah": "Shah, P., McCandlish, D. M., & Plotkin, J. B. (2015). Contingency and entrenchment in protein evolution under purifying selection. Proceedings of the National Academy of Sciences, 112, E3226–E3235. https://doi.org/10.1073/pnas.1412933112",
- "gould": "Gould, S. J., & Lewontin, R. C. (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. Proceedings of the Royal Society B, 205, 581–598. https://doi.org/10.1098/rspb.1979.0086",
- "lynch": "Lynch, M. (2007). The frailty of adaptive hypotheses for the origins of organismal complexity. Proceedings of the National Academy of Sciences, 104(suppl. 1), 8597–8604. https://doi.org/10.1073/pnas.0702207104",
+ "pillai": "Pillai, A. S., Chandler, S. A., Liu, Y., Signore, A. V., Cortez-Romero, C. R., Benesch, J. L. P., … Thornton, J. W. (2020). Origin of complexity in haemoglobin evolution. Nature, 581, 480–485. https://doi.org/10.1038/s41586-020-2292-y",
+ "shah": "Shah, P., McCandlish, D. M., & Plotkin, J. B. (2015). Contingency and entrenchment in protein evolution under purifying selection. Proc. Natl. Acad. Sci. U.S.A., 112, E3226–E3235. https://doi.org/10.1073/pnas.1412933112",
+ "gould": "Gould, S. J., & Lewontin, R. C. (1979). The spandrels of San Marco and the Panglossian paradigm: A critique of the adaptationist programme. Proc. R. Soc. B, 205, 581–598. https://doi.org/10.1098/rspb.1979.0086",
+ "lynch": "Lynch, M. (2007). The frailty of adaptive hypotheses for the origins of organismal complexity. Proc. Natl. Acad. Sci. U.S.A., 104(suppl. 1), 8597–8604. https://doi.org/10.1073/pnas.0702207104",
  "mcshea": "McShea, D. W., & Brandon, R. N. (2010). Biology's first law: The tendency for diversity and complexity to increase in evolutionary systems. University of Chicago Press.",
- "jones": "Jones, S., & Thornton, J. M. (1996). Principles of protein–protein interactions. Proceedings of the National Academy of Sciences, 93, 13–20. https://doi.org/10.1073/pnas.93.1.13",
- "loconte": "Lo Conte, L., Chothia, C., & Janin, J. (1999). The atomic structure of protein–protein recognition sites. Journal of Molecular Biology, 285, 2177–2198. https://doi.org/10.1006/jmbi.1998.2439",
+ "jones": "Jones, S., & Thornton, J. M. (1996). Principles of protein–protein interactions. Proc. Natl. Acad. Sci. U.S.A., 93, 13–20. https://doi.org/10.1073/pnas.93.1.13",
+ "loconte": "Lo Conte, L., Chothia, C., & Janin, J. (1999). The atomic structure of protein–protein recognition sites. J. Mol. Biol., 285, 2177–2198. https://doi.org/10.1006/jmbi.1998.2439",
  "chakrabarti": "Chakrabarti, P., & Janin, J. (2002). Dissecting protein–protein recognition sites. Proteins, 47, 334–343. https://doi.org/10.1002/prot.10085",
- "marsh": "Marsh, J. A., & Teichmann, S. A. (2015). Structure, dynamics, assembly, and evolution of protein complexes. Annual Review of Biochemistry, 84, 551–575. https://doi.org/10.1146/annurev-biochem-060614-034142",
+ "marsh": "Marsh, J. A., & Teichmann, S. A. (2015). Structure, dynamics, assembly, and evolution of protein complexes. Annu. Rev. Biochem., 84, 551–575. https://doi.org/10.1146/annurev-biochem-060614-034142",
  "levy08": "Levy, E. D., Boeri Erba, E., Robinson, C. V., & Teichmann, S. A. (2008). Assembly reflects evolution of protein complexes. Nature, 453, 1262–1265. https://doi.org/10.1038/nature06942",
- "choudhary": "Choudhary, C., Weinert, B. T., Wang, Y., Olsen, J. V., & Mann, M. (2014). The growing landscape of lysine acetylation links metabolism and cell signalling. Nature Reviews Molecular Cell Biology, 15, 536–550. https://doi.org/10.1038/nrm3841",
+ "choudhary": "Choudhary, C., Weinert, B. T., Wang, Y., Olsen, J. V., & Mann, M. (2014). The growing landscape of lysine acetylation links metabolism and cell signalling. Nat. Rev. Mol. Cell Biol., 15, 536–550. https://doi.org/10.1038/nrm3841",
 }
 
 # --------------------------------------------------------------------------------------- text
@@ -81,7 +82,8 @@ S = []          # (kind, text) ; kind: h1, p, fig, tab, box, caption
 
 S += [("h1", "Introduction")]
 S += [("p",
- "Every protein in a living cell is slowly being cooked. Reducing sugars react spontaneously with "
+ "Proteins in a living cell are continually and unavoidably modified by chemistry they do not "
+ "control. Reducing sugars react spontaneously with "
  "free amino groups — the ε-amino group of lysine and the α-amino group of the chain terminus — to "
  "give a Schiff base that rearranges into a stable Amadori product and, over longer times, into a "
  "heterogeneous family of advanced glycation end-products (AGEs).^[maillard,monnier,vistoli] The "
@@ -95,21 +97,22 @@ S += [("p",
  "of cellular and extracellular proteomes find AGE burdens that differ by orders of magnitude "
  "between proteins exposed to the same medium,^[thornalley,zhang] and within a single protein a few "
  "lysines are modified far faster than the rest.^[khalifah] Part of this is explained by chemistry "
- "that is local to the site: a lysine is more reactive when its neighbours include acidic residues "
- "that can catalyse the Amadori rearrangement, and models built on sequence context alone predict a "
+ "that is local to the site: a lysine is more reactive when its neighbors include acidic residues "
+ "that can catalyze the Amadori rearrangement, and models built on sequence context alone predict a "
  "useful fraction of known glycation sites.^[venkatraman,johansen] But local context is not the "
  "whole story, and the residual is usually attributed either to chance or, more quietly, to the "
  "idea that proteins which needed protection acquired it.")]
 S += [("p",
  "That second idea deserves a harder look, because it is an adaptationist default of exactly the "
  "kind that evolutionary biology has learned to distrust.^[gould] Selection for resistance to a "
- "slow, untargeted chemical insult is weak: each individual modification is nearly neutral, and the "
+ "slow, untargeted chemical insult is weak: an individual modification imposes at most a small and "
+ "often context-dependent cost, and the "
  "damage accrues over a protein's lifetime rather than in a single event. In small populations, "
  "weak selection of this kind is a poor engine of structural change.^[lynch] The alternative is that "
  "the protection, where it exists, was not built at all, but inherited from something else.")]
 S += [("p",
  "Constructive neutral evolution (CNE) supplies a mechanism for exactly that kind of inheritance. "
- "In CNE, a complex arrangement accumulates because each step is tolerated rather than favoured: a "
+ "In CNE, a complex arrangement accumulates because each step is tolerated rather than favored: a "
  "mutation that would otherwise be deleterious becomes neutral in the presence of a partner that "
  "suppresses its effect, after which both are locked in, because reverting either one re-exposes "
  "the original defect.^[stoltzfus99,gray,lukes] Two decades of work have made CNE the standard null "
@@ -124,13 +127,14 @@ S += [("p",
  "well on its own.^[hochberg] Entrenchment of this kind is a general feature of protein evolution "
  "under purifying selection.^[shah]")]
 S += [("p",
- "What has been missing from both literatures is any contact between them. Work on glycation asks "
+ "What appears to remain underexplored is the contact between these two literatures. Work on "
+ "glycation asks "
  "which residues react and why, and answers in terms of accessibility, local catalysis and sugar "
  "concentration. Work on CNE asks how complexes acquire parts they cannot lose, and answers in "
  "terms of tolerated mutations and entrenchment. Neither asks what the accumulated structure does "
  "to the chemistry of the surface it removes.")]
 S += [("p",
- "Those two literatures have not been put together, and when they are, they make a prediction. "
+ "Put side by side, the two make a prediction. "
  "Interfaces bury surface. Glycation requires surface. If complexes accumulate interfaces for "
  "reasons that have nothing to do with sugar, then some of the lysines those interfaces bury were "
  "glycation sites, and the lineage acquires a chemical robustness nobody selected for and nothing "
@@ -141,7 +145,7 @@ S += [("p",
 S += [("h1", "The hypothesis")]
 S += [("p",
  "Consider a protein that is part of a complex, and a mutation in one subunit that produces a "
- "structural protrusion at the interface. On its own the protrusion clashes, destabilises the "
+ "structural protrusion at the interface. On its own the protrusion clashes, destabilizes the "
  "assembly and is purged. If, however, a complementary recess arises in the partner subunit — "
  "before, after or alongside it — the protrusion is accommodated and the pair is tolerated "
  "(Figure 1a, b). Nothing about this sequence requires either change to be beneficial. What it "
@@ -154,8 +158,8 @@ S += [("p",
  "order of 1,200–2,000 Å² per side, and larger ones are common in permanent assemblies.^[jones,loconte,"
  "chakrabarti] Interface cores are enriched in hydrophobic residues, but their peripheries are "
  "polar and charged, and lysine is well represented there.^[chakrabarti,marsh] Some fraction of the "
- "surface that an accumulating interface removes is therefore lysine surface — and a buried lysine "
- "cannot react with a sugar that cannot reach it (Figure 1c).")]
+ "surface that an accumulating interface removes is therefore lysine surface, and a lysine buried in "
+ "an interface is far less available to a sugar in solution (Figure 1c).")]
 S += [("p",
  "The hypothesis is this: a measurable part of the variation in glycation susceptibility across the "
  "proteome is a by-product of interface accumulation that was never selected for chemical "
@@ -170,7 +174,7 @@ S += [("caption",
  "Figure 1. Neutral morphological masking. a) A neutral mutation in subunit A creates a protrusion "
  "that clashes with subunit B; unmasked, it is structurally disruptive and is purged. b) A "
  "complementary recess in B accommodates the protrusion. The pair is tolerated without being "
- "favoured, the interface grows, and a lysine (K) that was solvent-exposed is buried with "
+ "favored, the interface grows, and a lysine (K) that was solvent-exposed is buried with "
  "probability q. c) The arrangement is entrenched, because reverting either change re-exposes the "
  "clash. Only lysines that remain exposed can react with glucose (orange); the buried one is "
  "protected, although nothing selected it for protection.")]
@@ -181,7 +185,7 @@ S += [("p",
 S += [("p",
  "First, glycation has to be sensitive to burial. The chemistry says it should be. The initial "
  "attack requires an unprotonated ε-amino group accessible to a free sugar in solution, and the "
- "Amadori rearrangement that fixes the adduct is catalysed by neighbouring groups that must also be "
+ "Amadori rearrangement that fixes the adduct is catalyzed by neighboring groups that must also be "
  "positioned at the surface.^[venkatraman,khalifah] Predictors trained on known glycation sites find "
  "sequence context informative,^[johansen] which is a statement about the microenvironment, not a "
  "denial that the site must be reachable. A lysine buried in an obligate interface fails the first "
@@ -214,32 +218,34 @@ S += [("p",
 S += [("h1", "How large could the effect be?")]
 S += [("p",
  "Before any experiment, it is worth knowing what size of effect the hypothesis can possibly "
- "deliver, because an idea that predicts a 1% change in glycation rate is not worth testing. The "
- "arithmetic is simple enough to state in one line. Suppose that over the history of a lineage the "
- "interfaces of a subunit come to bury a fraction f of the surface that subunit would present in "
- "isolation, and that lysines able to act as glycation sites account for a fraction λ of that "
- "buried surface. If burial removes a site from the reaction entirely, the glycation rate constant "
- "of the complexed protein relative to its hypothetical free form is reduced by approximately the "
- "product f·λ, weighted by the relative reactivity of the sites that happen to be covered.")]
+ "deliver, because the significance of a small change depends on how long the protein lives and how "
+ "much damage accumulates over that time. Write r_i for the intrinsic glycation susceptibility of "
+ "lysine i in the free subunit, and a_i for the relative accessibility of that same lysine once the "
+ "complex has formed, with a_i = 1 for an unaffected site and a_i = 0 for one that is completely "
+ "buried. Summing over the N potentially reactive lysines, the fractional reduction in glycation "
+ "rate attributable to assembly is")]
+S += [("eq", "P = 1 \u2212 (\u03a3 r_i a_i) / (\u03a3 r_i)")]
 S += [("p",
- "Both quantities are directly computable from existing structures, and neither has been computed "
- "for this purpose. The first, f, follows from interface areas, which are well characterised: "
- "obligate interfaces are substantially larger than transient ones and a single subunit in a "
- "permanent assembly may contribute several of them.^[jones,loconte,marsh] The second, λ, follows "
- "from the amino-acid composition of interfaces, which is also known in aggregate — interface cores "
- "are hydrophobic, rims are polar, and lysine is distributed unevenly between the two.^[chakrabarti] "
- "What nobody has done is to intersect either statistic with the set of residues that are actually "
- "observed to be glycated.^[thornalley,zhang] That intersection is the whole hypothesis, and it "
- "requires no new experiment: the glycation-site catalogues and the structural data already exist.")]
+ "Two features of this expression matter, and both are lost if the effect is estimated from buried "
+ "area alone. Protection is weighted by reactivity rather than by surface: burying an unreactive "
+ "lysine changes nothing, whereas burying a single hotspot can move P substantially. Since glycation "
+ "rates differ by more than an order of magnitude between lysines in the same protein,^[khalifah,"
+ "iberg] which sites an interface happens to cover matters more than how much surface it removes, "
+ "and a fraction-of-surface-buried argument would overstate the protection in some proteins and "
+ "understate it in others. Accessibility is also not the only determinant of reactivity. The local "
+ "electrostatic environment that catalyzes the Amadori rearrangement can itself change on assembly, "
+ "even at sites where a_i remains close to one,^[venkatraman,johansen] so a_i is best read as a "
+ "first approximation to an effective quantity rather than a purely geometric one.")]
 S += [("p",
- "There is also a weighting problem worth naming. Glycation rates vary by more than an order of "
- "magnitude between lysines in the same protein,^[khalifah,iberg] so burying an average lysine and "
- "burying a hotspot are not the same event. The hypothesis in its strong form says something "
- "sharper than f·λ: because hotspots are defined partly by their local electrostatic "
- "environment,^[venkatraman,johansen] and because the same charged, polar microenvironments are "
- "over-represented at interface rims,^[chakrabarti] the sites that interfaces bury may be "
- "systematically more reactive than average. If so the effect is larger than the naive product; if "
- "the opposite is true it is smaller. Either way the quantity to measure is clear.")]
+ "Both terms are obtainable without new experiments. Relative accessibilities follow from structures "
+ "of the complex and of the isolated subunit, and interface areas and compositions are well "
+ "characterized in aggregate: obligate interfaces are substantially larger than transient ones, a "
+ "single subunit in a permanent assembly may contribute several of them, and interface cores and "
+ "rims differ systematically in how much lysine they carry.^[jones,loconte,chakrabarti,marsh] "
+ "Intrinsic susceptibilities can be approximated from sequence-context predictors^[johansen] or, "
+ "better, taken from the catalogs of experimentally observed glycation sites that already "
+ "exist.^[thornalley,zhang] What nobody has done is to intersect the two. That intersection is the "
+ "whole hypothesis, and computing it is the first thing I would ask anyone to do with it.")]
 
 S += [("h1", "What the hypothesis commits to: a minimal calculation")]
 S += [("p",
@@ -252,7 +258,7 @@ S += [("p",
 S += [("box", None)]
 S += [("p",
  "Figure 2 shows the outcome. Contacts accumulate with the ratchet-like trajectory the mechanism "
- "predicts: gains outnumber losses roughly two to one in this parameterisation, and no lineage "
+ "predicts: gains outnumber losses roughly two to one in this parameterization, and no lineage "
  "returns to its ancestral state (Figure 2a). The glycation rate constant falls — but only as fast "
  "as q allows (Figure 2b). At q = 0, when interfaces grow but never happen to cover a glycation "
  "site, the rate constant does not move at all; at q = 0.1 it falls by about 13% over 1,000 "
@@ -300,6 +306,18 @@ S += [("p",
  "protection is a property of the assembly, acquired at the time the assembly was. If the "
  "reconstructed ancestor is already resistant, it was not.")]
 
+S += [("p",
+ "It is worth separating two strengths of the claim, because they fail independently. The weak "
+ "form says only that interfaces accumulating for reasons unrelated to sugar will sometimes cover "
+ "reactive lysines, and that the resulting protection is incidental. Random burial suffices for "
+ "this, and the effect is real whether or not interfaces favor glycation hotspots. The strong form "
+ "says that the sites interfaces bury are systematically more reactive than average, because the "
+ "charged, polar microenvironments that catalyze the Amadori rearrangement^[venkatraman,johansen] "
+ "are also over-represented at interface rims.^[chakrabarti] The strong form is the more "
+ "interesting and the easier to refute; the weak form can survive its refutation. Table 2 "
+ "separates what is already established from what is proposed here.")]
+S += [("tab2", None)]
+
 S += [("h1", "Four systems where the test is already feasible")]
 S += [("p",
  "The hypothesis does not need a new model organism. Four systems already carry the reagents it "
@@ -308,8 +326,9 @@ S += [("p",
  "The fungal V-ATPase proton-pump ring is the cleanest case of a complex whose stoichiometry "
  "increased without an adaptive gain, and both the modern ring and its reconstructed ancestral "
  "subunits have been expressed and assembled.^[finnigan] Because the change is known to be "
- "neutral with respect to function, any difference in glycation between ancestral and modern "
- "subunits cannot be attributed to selection for chemical protection. The system is the closest "
+ "neutral with respect to function, a difference in glycation between ancestral and modern subunits "
+ "would be consistent with incidental protection, although an adaptive explanation could not be "
+ "excluded on that basis alone. The system is the closest "
  "thing available to a controlled experiment on the hypothesis.")]
 S += [("p",
  "Hemoglobin is the most informative case precisely because it looks like a counterexample. Its "
@@ -334,7 +353,7 @@ S += [("p",
  "interface should show no such protection, and albumin's well-documented susceptibility is "
  "consistent with that — though consistency with a single case is the weakest possible evidence, "
  "and is offered here only to show that the hypothesis is not immediately contradicted by the "
- "best-characterised glycated proteins.")]
+ "best-characterized glycated proteins.")]
 
 S += [("h1", "Competing explanations and limitations")]
 S += [("p",
@@ -356,10 +375,21 @@ S += [("p",
  "either selection or drift. Abundant proteins are under pressure to avoid spurious interactions, "
  "which shapes their surfaces, and abundant proteins are also the ones most often found in obligate "
  "complexes and most often detected in glycation surveys.^[levy08,zhang] An apparent depletion of "
- "glycation sites at interfaces could then be an artefact of what mass spectrometry sees. The "
+ "glycation sites at interfaces could then be an artifact of what mass spectrometry sees. The "
  "remedy is mundane but essential: any survey must control for abundance and for detection "
  "sensitivity, and must treat lysines within a single protein — some buried, some not — as the unit "
  "of comparison, rather than comparing whole proteins to each other.")]
+S += [("p",
+ "It is also worth stating plainly that structural protection and its evolutionary origin are "
+ "separate hypotheses, and that this paper argues for both. Showing that assembly reduces lysine "
+ "accessibility and slows glycation would establish morphological masking; it would say nothing "
+ "about whether constructive neutral evolution was its historical cause. Evidence for a neutral "
+ "origin needs more: the order in which interface contacts formed, the functional consequences of "
+ "the intermediate states, and an assessment of which adaptive explanations remain compatible with "
+ "the same end point. Ancestral reconstruction addresses the first of these and bears on the "
+ "second, but cannot by itself exclude selection. A reader who accepts the masking and rejects the "
+ "neutral origin has rejected half of what is proposed here, and the half they keep is still a "
+ "claim about protein chemistry worth testing.")]
 S += [("p",
  "Three further limitations are specific to the mechanism. Burial is not binary: residues at "
  "interface rims remain partly accessible,^[chakrabarti] and partial burial could in principle "
@@ -431,14 +461,14 @@ S += [("p",
  "quaternary structure governs which lysines are available at all, then the informative "
  "denominator is not the protein but the exposed lysine, and two proteins with identical sequences "
  "but different assembly states should be expected to give different answers. Recomputing existing "
- "catalogues on that basis would cost nothing and would test the hypothesis as a side effect.")]
+ "catalogs on that basis would cost nothing and would test the hypothesis as a side effect.")]
 S += [("h1", "Conclusions")]
 S += [("p",
  "Non-enzymatic glycation is one of the few processes in cell biology that no organism has ever "
  "been able to switch off, and the question of why some proteins suffer it less than others has "
  "been answered mainly in terms of local chemistry. I have argued that an evolutionary answer is "
  "also available, and that it does not require selection. Protein complexes accumulate interfaces "
- "through steps that are individually tolerated rather than favoured, and that accumulation is "
+ "through steps that are individually tolerated rather than favored, and that accumulation is "
  "hard to reverse once complementary changes have locked it in. Every interface removes "
  "solvent-accessible surface, and some of the surface removed carries lysines that sugars would "
  "otherwise have found. A lineage can therefore inherit resistance to glycation from an assembly "
@@ -452,49 +482,71 @@ S += [("p",
  "modern, entrenched descendant, and with the descendant pulled apart. Either the protection "
  "arrived when the complex did, or it did not.")]
 S += [("p",
- "More broadly, the case made here is that chemical robustness deserves the same scepticism that "
+ "More broadly, the case made here is that chemical robustness deserves the same skepticism that "
  "evolutionary biology now applies to complexity itself. Where a protein appears well defended, the "
  "first question should not be what the defence is for, but whether anything had to build it.")]
 
 BOX_TITLE = "Box 1. The minimal model"
 BOX = [
- "Each of 300 lineages begins with 12 solvent-exposed lysines and no masked interface contacts, and "
- "is followed for 1,000 generations. Per generation and per lineage:",
- "• a neutral protrusion arises with probability p_mut = 0.06; it is masked by a complementary "
- "recess with probability p_mask = 0.55, adding one contact, or is purged as structurally "
- "disruptive, changing nothing;",
- "• each new contact buries a still-exposed lysine with probability q (0, 0.1, 0.3 or 0.6);",
- "• each existing contact is lost with probability p_loss = 0.002, requiring both changes to revert, "
- "and re-exposes the lysine it had buried.",
- "The glycation rate constant is a readout, never a target: k_glyc = k_0 × (exposed lysines)/12. "
- "Under a glucose challenge G the damaged fraction follows dI/dt = k_glyc·G·(1 − I) − R·I with "
- "I(0) = 0, G = 2.5 and repair rate R = 0.35.",
- "All values are illustrative and are not fitted to any measurement. Code and outputs are archived "
- "(see Data availability).",
+ "Each of 300 lineages begins with 12 solvent-exposed reactive lysines and no masked interface "
+ "contacts, and is followed for 1,000 generations. Per generation and per lineage:",
+ "\u2022 a protrusion-generating mutation arises with probability p_mut = 0.06. Unmasked, the "
+ "protrusion is structurally disruptive and is purged; it becomes selectively neutral only once it "
+ "is masked, which happens with probability p_mask = 0.55 and adds one contact;",
+ "\u2022 each newly formed contact buries a still-exposed reactive lysine with probability q "
+ "(0, 0.1, 0.3 or 0.6);",
+ "\u2022 each existing contact is lost with probability p_loss = 0.002, which requires both the "
+ "protrusion and its complementary recess to revert, and re-exposes the lysine it had buried.",
+ "The glycation rate constant is a readout, never a target: k_glyc = k_0 \u00d7 (exposed reactive "
+ "lysines)/12. Under a glucose challenge G the damaged fraction follows dI/dt = k_glyc\u00b7G\u00b7"
+ "(1 \u2212 I) \u2212 D\u00b7I with I(0) = 0, G = 2.5 and an effective damage clearance rate "
+ "D = 0.35, which stands for turnover and any other route by which damaged protein leaves the pool "
+ "rather than for a specific repair pathway.",
+ "Two things are imposed rather than derived. The small value of p_loss relative to p_mask\u00b7p_mut "
+ "is what makes the process a ratchet, and q is defined per newly formed contact, which is not the "
+ "same quantity as the fraction of interface-buried residues that are reactive lysines; the two "
+ "coincide only if each contact buries one residue. All values are illustrative and are not fitted "
+ "to any measurement. Code and outputs are archived (see Data availability).",
 ]
 
 TABLE = [
  ("Prediction", "Test", "Result that would refute it"),
- ("1. Glycation sites are depleted at obligate interfaces.",
+ ("1. Interface burial predicts reduced modification, after controlling for accessibility, "
+  "chemistry and detection bias.",
   "Map experimentally determined glycation sites onto structures of obligate homo- and heteromers "
-  "and onto monomeric orthologs matched for length and composition.",
-  "Glycation-site density per lysine is the same in complexed and monomeric proteins."),
- ("2. The protection arrived with the complex, not before it.",
-  "Glycate resurrected monomeric ancestors of entrenched complexes and their modern descendants "
-  "under matched conditions.",
-  "Reconstructed ancestors are already as resistant as their modern descendants."),
- ("3. Protection scales with buried area, not with sequence context.",
-  "Regress per-lysine glycation rate on ΔSASA and on a sequence-context predictor score; compare "
-  "explanatory power.",
-  "ΔSASA adds nothing once sequence context is accounted for."),
- ("4. The effect is independent of glycemic exposure.",
+  "and onto monomeric orthologs, comparing buried and exposed lysines within the same protein and "
+  "matching for abundance and detection sensitivity.",
+  "Buried and exposed lysines are modified at indistinguishable rates once those covariates are "
+  "accounted for."),
+ ("2. Protection can arise without historical selection for glycation resistance.",
+  "Glycate resurrected monomeric ancestors of complexes whose assembly is independently known to "
+  "have been functionally neutral, and their modern descendants, under matched conditions.",
+  "Resistance appears only in lineages with a plausible history of glycemic stress, or ancestors "
+  "are already as resistant as their descendants."),
+ ("3. Interface burial explains variation beyond sequence context.",
+  "Regress per-lysine glycation rate on \u0394SASA and on a sequence-context predictor score; "
+  "compare explanatory power and the increment from adding burial.",
+  "\u0394SASA adds no explanatory power once sequence context is accounted for."),
+ ("4. Protection does not track glycemic exposure.",
   "Compare orthologous complexes from lineages with very different circulating sugar "
-  "concentrations and lifespans.",
-  "Protection tracks glycemic exposure, as selection for resistance would predict."),
- ("5. Dissociation restores the ancestral rate.",
+  "concentrations and lifespans, controlling for phylogenetic non-independence.",
+  "Protection scales with glycemic exposure, as selection for resistance would predict."),
+ ("5. Dissociation increases susceptibility under matched structural conditions.",
   "Measure glycation of the same protein assembled and dissociated at matched fraction-folded, "
-  "using interface mutants rather than denaturant where possible.",
-  "Dissociated subunits remain resistant, placing the protection in the sequence."),
+  "using interface mutants in preference to denaturant.",
+  "Dissociated subunits remain as resistant as the assembled complex, placing the protection in "
+  "the sequence rather than the quaternary structure."),
+]
+
+TABLE2 = [
+ ("Statement", "Evidence status"),
+ ("Protein interfaces can become evolutionarily entrenched.", "Published evidence"),
+ ("Lysine accessibility influences glycation.", "Published biochemical evidence"),
+ ("Complex formation buries lysines.", "Established structural principle"),
+ ("Neutral interface accumulation reduces glycation.", "Proposed hypothesis"),
+ ("Chemical robustness can be inherited as a non-adaptive by-product.",
+  "Proposed evolutionary interpretation"),
+ ("The mechanism materially affects protein aging.", "Untested implication"),
 ]
 
 
@@ -507,10 +559,28 @@ def cite_number(key):
 
 CITE = re.compile(r"\^\[([a-z0-9_,]+)\]")
 
+SUB = re.compile(r"\b([rakpDGI])_(i|glyc|mut|mask|loss|0)\b")
+
+def plain(par, text, size=None, italic=False):
+    """Add text, turning x_sub into a real subscript."""
+    pos = 0
+    for m in SUB.finditer(text):
+        r = par.add_run(text[pos:m.start()])
+        if size: r.font.size = size
+        if italic: r.italic = True
+        r = par.add_run(m.group(1)); r.italic = True
+        if size: r.font.size = size
+        r = par.add_run(m.group(2)); r.font.subscript = True
+        if size: r.font.size = size
+        pos = m.end()
+    r = par.add_run(text[pos:])
+    if size: r.font.size = size
+    if italic: r.italic = True
+
 def add_text(par, text):
     pos = 0
     for m in CITE.finditer(text):
-        par.add_run(text[pos:m.start()])
+        plain(par, text[pos:m.start()])
         nums = [cite_number(k) for k in m.group(1).split(",")]
         nums.sort()
         groups, start, prev = [], nums[0], nums[0]
@@ -521,7 +591,7 @@ def add_text(par, text):
             prev = n if n is not None else prev
         r = par.add_run("[" + ",".join(groups) + "]"); r.font.superscript = True
         pos = m.end()
-    par.add_run(text[pos:])
+    plain(par, text[pos:])
 
 def build(doc, with_front):
     st = doc.styles["Normal"]; st.font.name = "Times New Roman"; st.font.size = Pt(12)
@@ -550,6 +620,26 @@ def build(doc, with_front):
             head(text)
         elif kind == "p":
             add_text(doc.add_paragraph(), text)
+        elif kind == "eq":
+            q = doc.add_paragraph(); q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            q.paragraph_format.line_spacing = 1.3
+            q.paragraph_format.space_before = Pt(4); q.paragraph_format.space_after = Pt(6)
+            plain(q, text)
+        elif kind == "tab2":
+            q = doc.add_paragraph(); q.paragraph_format.line_spacing = 1.3
+            r = q.add_run("Table 2. What is already established, and what this paper proposes.")
+            r.italic = True; r.font.size = Pt(10)
+            t = doc.add_table(rows=0, cols=2); t.style = "Table Grid"
+            t.alignment = WD_TABLE_ALIGNMENT.CENTER
+            for i, row in enumerate(TABLE2):
+                for c, v in zip(t.add_row().cells, row):
+                    c.text = ""
+                    par = c.paragraphs[0]; par.paragraph_format.line_spacing = 1.0
+                    par.paragraph_format.space_after = Pt(2)
+                    rr = par.add_run(v); rr.font.size = Pt(9.5); rr.bold = (i == 0)
+            for w, col in zip((Inches(3.9), Inches(2.3)), t.columns):
+                for c in col.cells:
+                    c.width = w
         elif kind == "caption":
             p = doc.add_paragraph(); p.paragraph_format.line_spacing = 1.3
             r = p.add_run(text); r.font.size = Pt(10); r.italic = True
@@ -561,7 +651,7 @@ def build(doc, with_front):
             for line in BOX:
                 q = doc.add_paragraph(); q.paragraph_format.line_spacing = 1.3
                 q.paragraph_format.left_indent = Inches(0.3); q.paragraph_format.space_after = Pt(3)
-                r = q.add_run(line); r.font.size = Pt(10.5)
+                plain(q, line, size=Pt(10.5))
         elif kind == "tab":
             p = doc.add_paragraph(); p.paragraph_format.line_spacing = 1.3
             r = p.add_run("Table 1. Predictions of the neutral-masking hypothesis and the observations "
@@ -632,7 +722,7 @@ if __name__ == "__main__":
     doc.save(out)
     body = CITE.sub("", " ".join(t for k, t in S if k == "p"))
     title_page(f"{len(body.split())} words of body text (abstract, box, table, figure legends, "
-               f"declarations and the {len(order)} references excluded). 2 figures, 1 table, 1 box.")
+               f"declarations and the {len(order)} references excluded). 2 figures, 2 tables, 1 box.")
     print("body words:", len(body.split()))
     print("abstract words:", len(ABSTRACT.split()))
     print("intro words:", len(CITE.sub("", " ".join(t for k, t in S[1:7] if k == "p")).split()))
