@@ -152,7 +152,12 @@ S += [("p",
  "(Figure 1a, b). Nothing about this sequence requires either change to be beneficial. What it "
  "requires is only that the masked state be no worse than the ancestral one, and that the two "
  "changes together be harder to undo than to acquire, which is the defining asymmetry of a "
- "CNE ratchet.^[stoltzfus99,hochberg]")]
+ "CNE ratchet.^[stoltzfus99,hochberg] The ordering is not free, however. A protrusion that is "
+ "deleterious on its own is removed on the timescale of selection, so the complementary recess "
+ "must either already be present in the partner, arise in the same genetic background, or arrive "
+ "before the unmasked variant is eliminated. Pre-existing permissive variation is the least "
+ "demanding of these and probably the common case. This is a real constraint on how often the "
+ "process can run, and one a survey of interface histories would quantify.")]
 S += [("p",
  "Each such event enlarges the interface, and enlarging an interface removes solvent-accessible "
  "surface area (SASA). Obligate interfaces are large: a typical pairwise interface buries of the "
@@ -351,7 +356,13 @@ S += [("p",
  "numbers for a given proteome is the first thing to check, and it decides which form of the "
  "hypothesis is testable today: a depletion of a few percent would not be resolvable with "
  "anything now available, and claiming otherwise from a null result would be an error of power, "
- "not of biology.")]
+ "not of biology. Two qualifications attach to these numbers. They assume independent "
+ "observations and a known null proportion, whereas lysines cluster within proteins, orthologs "
+ "are phylogenetically non-independent and the baseline proportion is itself estimated, all of "
+ "which raise the requirement. And the depletion of observed glycation sites is not numerically "
+ "the same quantity as the reduction P in the rate constant: site catalogs record whether a "
+ "modification was detected at all, not how fast it accumulated, so the two coincide only under "
+ "assumptions about detection thresholds that should be stated.")]
 
 S += [("h1", "Four systems where the test is already feasible")]
 S += [("p",
@@ -382,9 +393,13 @@ S += [("p",
  "been established and the buried positions are annotated.^[hochberg] Asking whether glycation "
  "sites are depleted among those positions is a bioinformatic exercise over data that exist.")]
 S += [("p",
- "Finally, serum albumin is the control the hypothesis needs. It is monomeric, it is long-lived, it "
- "faces the same circulating glucose as hemoglobin, and its principal glycation sites have been "
- "mapped.^[iberg] If interface burial is doing the work claimed here, a protein with no obligate "
+ "Finally, serum albumin is the control the hypothesis needs. It is monomeric, it is long-lived "
+ "and its principal glycation sites have been mapped.^[iberg] Its exposure is not identical to "
+ "hemoglobin’s: albumin meets plasma glucose directly, whereas hemoglobin sees the "
+ "intracellular concentration of the erythrocyte, and the two differ in absolute level and in "
+ "how fast they track a change. The comparison is therefore between proteins facing the same "
+ "glycemic regime through different compartments, so the contrast is qualitative rather than a "
+ "matched pair. If interface burial is doing the work claimed here, a protein with no obligate "
  "interface should show no such protection, and albumin's well-documented susceptibility is "
  "consistent with that — though consistency with a single case is the weakest possible evidence, "
  "and is offered here only to show that the hypothesis is not immediately contradicted by the "
@@ -502,29 +517,29 @@ S += [("p",
  "catalogs on that basis would cost nothing and would test the hypothesis as a side effect.")]
 S += [("h1", "Conclusions")]
 S += [("p",
- "Non-enzymatic glycation is one of the few processes in cell biology that no organism has ever "
- "been able to switch off, and the question of why some proteins suffer it less than others has "
- "been answered mainly in terms of local chemistry. I have argued that an evolutionary answer is "
- "also available, and that it does not require selection. Protein complexes accumulate interfaces "
- "through steps that are individually tolerated rather than favored, and that accumulation is "
- "hard to reverse once complementary changes have locked it in. Every interface removes "
- "solvent-accessible surface, and some of the surface removed carries lysines that sugars would "
- "otherwise have found. A lineage can therefore inherit resistance to glycation from an assembly "
+ "No organism has ever been able to switch off non-enzymatic glycation, and why some proteins "
+ "suffer it less than others has been answered mainly in terms of local chemistry. I have argued that an evolutionary answer is "
+ "also available, and needs no selection. Protein complexes accumulate interfaces through "
+ "individually tolerated steps, and that accumulation is hard to reverse once complementary "
+ "changes lock it in. Every interface removes "
+ "solvent-accessible surface, and some of it carries lysines that sugars would otherwise have "
+ "found. A lineage can therefore inherit resistance to glycation from an assembly "
  "history that had nothing to do with sugar at all. What it gains is time, not immunity: a "
  "reduction in rate that looks negligible in a snapshot stretches the interval before any given "
  "level of damage is reached.")]
 S += [("p",
- "The proposal is deliberately narrow, and it rests on a single measurable quantity: how often a "
- "growing interface happens to bury a glycation site. If that number is near zero the idea is "
- "empty, and a structural survey of existing complexes can settle it without new experiments. If "
- "it is not, the decisive test already exists in the laboratories that reconstruct ancestral "
- "proteins: compare the glycation kinetics of a resurrected monomeric ancestor with those of its "
- "modern, entrenched descendant, and with the descendant pulled apart. Either the protection "
+ "The proposal is deliberately narrow. In the illustrative model one quantity decides "
+ "everything: how often a growing interface happens to bury a glycation site. In a real protein "
+ "it sets only the opportunity: what follows depends also on how reactive the covered sites "
+ "are, how completely they are buried, and how long the protein lives. If the opportunity is near zero the idea is empty, and a structural survey of existing complexes can settle it without new experiments. If "
+ "it is not, the decisive test already exists wherever ancestral proteins are reconstructed: "
+ "compare the glycation kinetics of a resurrected monomeric ancestor, its modern entrenched "
+ "descendant, and that descendant pulled apart. Either the protection "
  "arrived when the complex did, or it did not.")]
 S += [("p",
- "More broadly, the case made here is that chemical robustness deserves the same skepticism that "
- "evolutionary biology now applies to complexity itself. Where a protein appears well defended, the "
- "first question should not be what the defence is for, but whether anything had to build it.")]
+ "More broadly, chemical robustness deserves the same skepticism evolutionary biology now "
+ "applies to complexity itself. Where a protein appears well defended, the first question "
+ "should not be what the defense is for, but whether anything had to build it.")]
 
 BOX_TITLE = "Box 1. The minimal model"
 BOX = [
@@ -775,7 +790,13 @@ if __name__ == "__main__":
     print("body words:", len(body.split()))
     print("abstract words:", len(ABSTRACT.split()))
     print("intro words:", len(CITE.sub("", " ".join(t for k, t in S[1:7] if k == "p")).split()))
-    print("conclusions words:", len(CITE.sub("", " ".join(t for k, t in S if k == "p" and t.startswith(
-        ("Non-enzymatic glycation is one", "The proposal is deliberately", "More broadly")))).split()))
+    ci = next(i for i, (k, t) in enumerate(S) if k == "h1" and t == "Conclusions")
+    conc = []
+    for k, t in S[ci + 1:]:
+        if k == "h1":
+            break
+        if k == "p":
+            conc.append(t)
+    print("conclusions words:", len(CITE.sub("", " ".join(conc)).split()))
     print("references:", len(order), "title words:", len(TITLE.split()), "subtitle:", len(SUBTITLE.split()))
     print("uncited refs:", sorted(set(REFS) - set(order)))

@@ -52,7 +52,7 @@ p.add_run(
 
 p = P(); r = p.add_run("Compliance with the rubric. "); r.bold = True
 p.add_run("The hypothesis is stated in the abstract and again in the second section, and is supported "
-          "by published data throughout. The manuscript contains 4,761 words of body text, 31 "
+          "by published data throughout. The manuscript contains 4,976 words of body text, 31 "
           "references, two figures, two tables and one box, within the Hypotheses limits of "
           "4,000–5,000 words, 120 references and six display items. It includes an Introduction "
           "and Conclusions, is written in US English, and reference to unpublished work is confined to "
