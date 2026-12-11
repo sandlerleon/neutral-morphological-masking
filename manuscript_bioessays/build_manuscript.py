@@ -278,11 +278,13 @@ S += [("caption",
 S += [("p",
  "This calculation proves nothing about proteins. Its value is that it makes the hypothesis "
  "falsifiable in a specific place. The whole claim rests on q being materially greater than zero in "
- "real complexes, and q is measurable: it is the fraction of interface-buried residues that are "
- "lysines with the sequence context of a glycation site. If a structural survey returns a q "
- "indistinguishable from the proteome-wide lysine frequency weighted by burial — that is, if "
- "interfaces bury lysines no more and no less than chance, and the resulting protection is "
- "negligible — the hypothesis is uninteresting even if it is technically true. The model also shows "
+ "real complexes, and q is estimable: it is the probability that a newly formed interface contact "
+ "buries a lysine carrying the sequence context of a glycation site, which follows from the lysine "
+ "content of interface cores together with the reactivity of the particular sites they cover. If a "
+ "structural survey returns a q indistinguishable from what burial of an average patch of surface "
+ "would give — that is, if interfaces bury reactive lysines no more and no less than chance, and "
+ "the resulting protection is negligible — the strong form of the hypothesis fails and the weak "
+ "form is uninteresting even where it is technically true. The model also shows "
  "that the effect saturates, because the pool of exposed lysines shrinks, so the prediction is of a "
  "bounded, early-acting protection rather than an unlimited one.")]
 
@@ -678,7 +680,8 @@ def build(doc, with_front):
     head("Data availability")
     doc.add_paragraph("The code that produces Figure 2 and Box 1, together with its numerical output, "
                       "is openly available at https://github.com/sandlerleon/neutral-morphological-masking "
-                      "(MIT license), archived as release v1.0.0. No new experimental data were "
+                      "(MIT license) and archived at https://doi.org/10.5281/zenodo.25106493 (release "
+                      "v1.0.0). No new experimental data were "
                       "generated.")
     head("Declaration of generative AI")
     doc.add_paragraph("During the preparation of this work the author used a large language model "
