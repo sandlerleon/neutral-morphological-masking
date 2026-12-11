@@ -68,17 +68,19 @@ p.add_run("The author declares no conflict of interest. The work received no fun
 p = P(); r = p.add_run("Suggested arm’s-length reviewers. "); r.bold = True
 p.add_run("None of the following has collaborated with me or has any connection to this work.")
 for name in (
-  "Arlin Stoltzfus, Institute for Bioscience and Biotechnology Research / NIST, Rockville, MD, USA "
-  "— originator of constructive neutral evolution.",
-  "Georg K. A. Hochberg, Max Planck Institute for Terrestrial Microbiology and "
-  "Philipps-Universität Marburg, Germany — entrenchment of molecular complexes and "
-  "interface evolution.",
+  "Arlin Stoltzfus, Institute for Bioscience and Biotechnology Research, Rockville, MD, USA "
+  "— originator of constructive neutral evolution. (No institutional address is publicly "
+  "listed; the Institute can forward.)",
+  "Joseph W. Thornton, Departments of Ecology & Evolution and Human Genetics, University of "
+  "Chicago, Chicago, IL, USA — joet1@uchicago.edu — ancestral sequence reconstruction and "
+  "the entrenchment of molecular complexes.",
   "Michael Lynch, Biodesign Center for Mechanisms of Evolution, Arizona State University, "
-  "Tempe, AZ, USA — non-adaptive origins of biological complexity.",
-  "Joseph A. Marsh, MRC Human Genetics Unit, University of Edinburgh, UK — structure, "
-  "assembly and evolution of protein complexes and their interfaces.",
-  "Nessar Ahmed, Manchester Metropolitan University, Manchester, UK — protein glycation and "
-  "advanced glycation end-products in disease.",
+  "Tempe, AZ, USA — mlynch11@asu.edu — non-adaptive origins of biological complexity.",
+  "Joseph A. Marsh, MRC Human Genetics Unit, University of Edinburgh, Edinburgh, UK "
+  "— joseph.marsh@ed.ac.uk — structure, assembly and evolution of protein complexes and "
+  "their interfaces.",
+  "Nessar Ahmed, Manchester Metropolitan University, Manchester, UK — n.ahmed@mmu.ac.uk "
+  "— protein glycation and advanced glycation end-products in disease.",
 ):
     p = P(name); p.paragraph_format.left_indent = Inches(0.3); p.paragraph_format.space_after = Pt(3)
 
