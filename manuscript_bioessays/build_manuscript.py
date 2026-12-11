@@ -678,7 +678,8 @@ def build(doc, with_front):
     head("Data availability")
     doc.add_paragraph("The code that produces Figure 2 and Box 1, together with its numerical output, "
                       "is openly available at https://github.com/sandlerleon/neutral-morphological-masking "
-                      "(MIT license). No new experimental data were generated.")
+                      "(MIT license), archived as release v1.0.0. No new experimental data were "
+                      "generated.")
     head("Declaration of generative AI")
     doc.add_paragraph("During the preparation of this work the author used a large language model "
                       "(Claude, Anthropic) to draft and edit text, to write the simulation code, and to "
