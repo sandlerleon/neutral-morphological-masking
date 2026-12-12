@@ -21,12 +21,12 @@ P("")
 P("Dear Dr. Bresnick,")
 
 P("I am submitting the manuscript “Neutral morphological masking: could interface evolution bury "
-  "lysines and slow protein glycation as a by-product?” for consideration as a Hypotheses article "
+  "lysines and slow protein glycation as a byproduct?” for consideration as a Hypotheses article "
   "in the Insights & Perspectives section.")
 
 p = P(); r = p.add_run("Why this is novel and timely. "); r.bold = True
 p.add_run(
-  "Non-enzymatic glycation damages proteins at exposed lysines throughout life, and the wide "
+  "Nonenzymatic glycation damages proteins at exposed lysines throughout life, and the wide "
   "variation in susceptibility between proteins is usually explained by local sequence context or, "
   "implicitly, by selection for protection. Separately, work on constructive neutral evolution has "
   "shown that protein complexes accumulate interfaces through steps that are tolerated rather than "
@@ -45,7 +45,7 @@ p.add_run(
   "An earlier, related theoretical manuscript on neutral morphological masking in artificial-cell "
   "chiral scaffolds is available as a preprint (https://doi.org/10.5281/zenodo.22150664). The "
   "present manuscript substantially redevelops the concept in the context of naturally occurring "
-  "protein complexes, evolutionary entrenchment, lysine accessibility and non-enzymatic glycation. "
+  "protein complexes, evolutionary entrenchment, lysine accessibility and nonenzymatic glycation. "
   "It introduces distinct biological predictions and falsification criteria and does not rely on "
   "the earlier chiral-scaffold simulation. The preprint is disclosed here for editorial "
   "transparency.")
@@ -80,7 +80,7 @@ for name in (
   "— joseph.marsh@ed.ac.uk — structure, assembly and evolution of protein complexes and "
   "their interfaces.",
   "Nessar Ahmed, Manchester Metropolitan University, Manchester, UK — n.ahmed@mmu.ac.uk "
-  "— protein glycation and advanced glycation end-products in disease.",
+  "— protein glycation and advanced glycation end products in disease.",
 ):
     p = P(name); p.paragraph_format.left_indent = Inches(0.3); p.paragraph_format.space_after = Pt(3)
 
